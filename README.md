@@ -1,84 +1,24 @@
 # Gustavo Monteiro
 
-**`Software Engineer`**
+**Senior Backend Engineer · Go & Kotlin · Brazil**
 
-I'm a brazilian software engineer with over **6 years of experience**, with a primary focus on **back-end**.  
-I'm currently dedicated to developing **productivity applications** using **Swift** and **SwiftUI**, integrating **Artificial Intelligence** to boost efficiency while deepening my expertise.
+I build backend systems for payments and business operations. I'm especially interested in what happens when a request times out, a webhook arrives twice, or a payment needs to be reconciled.
 
-<p align="left">
-    <a href="https://github.com/gvmonteiro?tab=followers">
-        <img 
-            alt="Followers" 
-            title="Follow me on GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/gvmonteiro?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Followers&logoColor=white"
-        />
-    </a>
-</p>
+## What I work on
 
----
+- **iFood** — Senior Software Engineer working on backend services in Go and Kotlin, with a focus on reliability and observability.
+- **[iCabos](https://www.icabos.com.br/)** — I lead engineering for a B2B electrical cable procurement platform. We build tools that help buyers, consultants, and suppliers move from a quote request to an order.
+- **[The Symple Tech](https://github.com/thesympletech)** — I build **Symple Business**, a platform for recurring billing, payment tracking, and customer notifications. I also build iOS apps with SwiftUI, including **[Symplescription](https://apps.apple.com/br/app/symplescription/id6759169524)**, a subscription tracker.
 
-### Languages and Tools
+## Engineering focus
 
-<img 
-    align="left" 
-    alt="Go"
-    title="Go" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg"          
-/>
-<img 
-    align="left" 
-    alt="Swift"
-    title="Swift" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg"
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
+- **Backend:** Go, Kotlin, APIs, gRPC, PostgreSQL, and Redis.
+- **Reliability:** asynchronous processing, idempotency, payment reconciliation, and observability.
+- **Product development:** TypeScript and Next.js for web; Swift and SwiftUI for iOS.
 
-<br/>
-<br/>
+## Public work
 
-### Stats
+- **[grpc-services](https://github.com/gvmonteiro/grpc-services)** — A small Go project exploring how services communicate over gRPC.
+- **[Symplescription on the App Store](https://apps.apple.com/br/app/symplescription/id6759169524)** — An iOS app to track subscriptions and see what's due next.
 
-<p>
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=gvmonteiro&theme=transparent&layout=compact&custom_title=Techs&langs_count=9" 
-  />
-
-</p>
+[Connect on LinkedIn](https://www.linkedin.com/in/gustavolmonteiro/)
